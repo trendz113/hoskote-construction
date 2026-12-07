@@ -74,6 +74,25 @@ function cleanPhone(raw) {
   if (digits.length < 8 || digits.length > 13 || /^(\d)\1+$/.test(digits)) return null;
   return String(raw).trim().slice(0, 20);
 }
+
+// Optional Google tags. Nothing loads until you set GA_MEASUREMENT_ID and/or GOOGLE_ADS_ID in Railway.
+app.get('/assets/tags.js', (req, res) => {
+  const ga = (process.env.GA_MEASUREMENT_ID || '').trim();
+  const ads = (process.env.GOOGLE_ADS_ID || '').trim();
+  const label = (process.env.GOOGLE_ADS_CONVERSION_LABEL || '').trim();
+  res.type('application/javascript').set('Cache-Control', 'public, max-age=300');
+  if (!/^(G|AW)-[A-Z0-9-]+$/i.test(ga) && !/^AW-[0-9]+$/i.test(ads)) return res.send('/* tags off */');
+  const G = /^G-[A-Z0-9]+$/i.test(ga) ? ga : '';
+  const A = /^AW-[0-9]+$/i.test(ads) ? ads : '';
+  const L = /^[A-Za-z0-9_-]+$/.test(label) ? label : '';
+  res.send(`(function(){var G=${JSON.stringify(G)},A=${JSON.stringify(A)},L=${JSON.stringify(L)};
+if(!G&&!A)return;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+(G||A);document.head.appendChild(s);
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());
+if(G)gtag('config',G);if(A)gtag('config',A);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
+var t=h.indexOf('wa.me')>-1?'whatsapp_click':(h.indexOf('tel:')===0?'phone_click':'');if(!t)return;
+if(G)gtag('event',t);if(A&&L)gtag('event','conversion',{send_to:A+'/'+L});});})();`);
+});
 app.use(express.static(path.join(__dirname, 'public'), {
   extensions: ['html'],
   setHeaders(res, filePath) {
