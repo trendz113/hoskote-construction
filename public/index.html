@@ -240,37 +240,13 @@
 </div></section>
 
 <section class="section section--alt" id="inspection-policy"><div class="container">
-  <div class="policy-card" id="policy-card">
-    <h2 class="policy-title">Property Inspection &amp; Quotation Policy</h2>
-    <p class="policy-lead">A proper quotation starts with seeing your plot. Property inspections are by appointment. The inspection terms are explained before you confirm anything.</p>
-    <div class="policy-cols">
-      <div>
-        <h4>How it works</h4>
-        <ul class="policy-list">
-          <li><strong>Free:</strong> phone consultation, general construction information and a preliminary discussion about your requirements.</li>
-          <li>For a physical visit, share your property location and basic details first.</li>
-          <li>Our representative visits only after the inspection is confirmed with you and an appointment is scheduled.</li>
-          <li>The inspection includes a physical visit, site observations and photographs where permitted.</li>
-          <li>We then share a construction feasibility discussion and a property-specific quotation according to the agreed inspection scope.</li>
-          <li>This applies to bank auction properties, purchased properties, vacant plots and other property inspection requests.</li>
-        </ul>
-      </div>
-      <div>
-        <h4>What a physical inspection is not</h4>
-        <ul class="policy-list policy-list--not">
-          <li>It is not legal title verification. Please use a qualified lawyer for title and document checks.</li>
-          <li>It is not an auction valuation or auction due diligence.</li>
-          <li>It is not soil testing or a structural safety certification.</li>
-          <li>Other specialist services are not included unless separately agreed.</li>
-        </ul>
-        <p class="fine" style="margin-top:.9rem;">We assess the site for construction. The quotation covers the scope agreed with you and is not a promise of a final price outside that scope.</p>
-      </div>
-    </div>
-    <div class="policy-foot">
-      <a class="btn btn--primary btn--md" href="/book-inspection">Book a Property Inspection</a>
-      <a class="link-arrow" href="/inspection-policy">Read the full policy</a>
-    </div>
+  <div class="section-head"><h2>How we quote your house</h2><p>Phone consultation and general construction information are free. A quotation that is specific to your plot follows an inspection of the site.</p></div>
+  <div class="card-grid">
+    <div class="info-card"><h3>1. Tell us about your plot</h3><p>Share your location, plot size, floors and timeline on WhatsApp or the enquiry form.</p></div>
+    <div class="info-card"><h3>2. We inspect the site</h3><p>We confirm an appointment, visit your plot and check what is needed to build.</p></div>
+    <div class="info-card"><h3>3. Written quotation</h3><p>You receive a quotation for your plot, with inclusions and exclusions, before you decide.</p></div>
   </div>
+  <p style="margin-top:1.25rem;"><a class="btn btn--primary btn--md" href="/book-inspection">Book a Site Inspection</a> <a class="link-arrow" href="/inspection-policy">How inspections and quotations work</a></p>
 </div></section>
 
 <section class="section" id="why-us"><div class="container">
@@ -290,6 +266,12 @@
 
 <!-- OWNER PLACEHOLDER: genuine customer testimonials. None are shown because none could be verified.
      Add real ones (name, project, permission, link to the Google review) per owner-review/OWNER-APPROVAL-CHECKLIST.md before showing this section. -->
+<section class="section" id="reviews" hidden><div class="container">
+  <div class="section-head"><h2>What our customers say</h2></div>
+  <div class="card-grid" id="reviews-list"></div>
+</div></section>
+<script src="/assets/reviews.js"></script>
+<script>(function(){var r=window.HC_REVIEWS||[];if(!r.length)return;var s=document.getElementById('reviews'),l=document.getElementById('reviews-list');r.forEach(function(x){var d=document.createElement('div');d.className='info-card';var p=document.createElement('p');p.textContent='\u201C'+x.text+'\u201D';var h=document.createElement('h3');h.style.fontSize='1rem';h.textContent=x.name+(x.place?', '+x.place:'');d.appendChild(p);d.appendChild(h);l.appendChild(d)});s.hidden=false;})();</script>
 <section class="section" id="small-jobs"><div class="container">
   <div class="section-head"><h2>Small job? Leaking bathroom? We take those too.</h2><p>You do not need a new house to work with us. We take renovation work for flats and houses, from cutting a wall opening and plastering to tile work, and fix bathroom leakage with proper waterproofing, in Hoskote and nearby areas.</p></div>
   <div class="sec-foot"><a href="/renovation-bathroom-waterproofing" class="btn btn--primary">See Renovation and Bathroom Waterproofing</a> <a href="https://wa.me/919742801802?text=Hello%2C%20I%20need%20a%20quote%20for%20renovation%20%2F%20bathroom%20waterproofing.%0A%0ALocation%3A%0AWhat%20needs%20to%20be%20done%3A" class="btn btn--whatsapp" rel="noopener">Send Photos on WhatsApp</a></div>
@@ -297,29 +279,14 @@
 <section class="section section--alt" id="faq-preview"><div class="container">
   <div class="section-head"><h2>Questions before you contact us</h2><p>The short answers. <a href="/faq" style="text-decoration:underline;">See all FAQs</a>.</p></div>
   <div class="two-col">
-    <div class="scope-box"><h3>How do I book a property inspection?</h3><p>Submit your property details on the <a href="/book-inspection" style="text-decoration:underline;">booking page</a>. We review them, explain the terms and confirm an appointment.</p></div>
-    <div class="scope-box"><h3>What are the inspection terms?</h3><p>The inspection terms, including any charges, how they are adjusted if you build with us, and cancellation terms, are shared with you in writing before you confirm an appointment.</p></div>
-    <div class="scope-box"><h3>Can I get a detailed quotation without a visit?</h3><p>No. Use the calculator for an indicative figure. A property-specific quotation follows an inspection.</p></div>
-    <div class="scope-box"><h3>Do you inspect bank auction properties?</h3><p>Yes, as a construction assessment, after we review the details you share. See <a href="/bank-auction-property-inspection" style="text-decoration:underline;">bank auction inspection</a>.</p></div>
+    <div class="scope-box"><h3>What does the package rate include?</h3><p>Each package lists what is included and what is budgeted separately. See the <a href="/packages" style="text-decoration:underline;">construction packages</a>.</p></div>
+    <div class="scope-box"><h3>How do payments work?</h3><p>Payments are stage-wise against construction progress, as set out in your written agreement.</p></div>
+    <div class="scope-box"><h3>Can I get a detailed quotation without a visit?</h3><p>Use the calculator for an indicative figure. A quotation specific to your plot follows an inspection.</p></div>
+    <div class="scope-box"><h3>Do you take small jobs?</h3><p>Yes. We also take renovation, bathroom waterproofing and wall cutting work. See <a href="/renovation-bathroom-waterproofing" style="text-decoration:underline;">renovation and waterproofing</a>.</p></div>
   </div>
 </div></section>
 
 
-<section class="section" id="office-visit"><div class="container">
-  <div class="office-card">
-    <div>
-      <h2>Office Visit &amp; Completed Project Viewing</h2>
-      <p>If you are genuinely interested in building with us, you are welcome to visit our office to understand:</p>
-      <ul><li>Construction packages</li><li>Material specifications</li><li>The construction process</li><li>Completed projects</li><li>End-to-end services</li></ul>
-      <p style="margin-top:.9rem;">Please request your appointment at least <span data-cfg="officeNotice">1 to 2 days</span> in advance and wait for our confirmation. We are not able to receive walk-in visits without a confirmed appointment.</p>
-      <p style="margin-top:.4rem;">Balaji Gold City, Hoskote, Bengaluru Rural 562114. Mon&ndash;Sat 9:00 AM &ndash; 6:00 PM; Sunday 10:00 AM &ndash; 2:00 PM, by confirmed appointment only.</p>
-    </div>
-    <div class="btn-stack">
-      <a data-wa="office" href="https://wa.me/919742801802" class="btn btn--whatsapp btn--lg" rel="noopener"><svg class="ic ic--fill " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.25-1.5A9.9 9.9 0 1 0 12.04 2zm0 1.8a8.1 8.1 0 1 1-4.2 15l-.3-.18-3.1.9.9-3-.2-.3A8.1 8.1 0 0 1 12.04 3.8zM8.6 7.5c-.2 0-.5.07-.75.35-.25.27-.95.93-.95 2.27s.97 2.63 1.1 2.8c.14.2 1.9 3 4.7 4.08 2.3.9 2.77.72 3.27.67.5-.04 1.6-.65 1.83-1.28.22-.63.22-1.17.15-1.28-.07-.12-.25-.2-.52-.33-.27-.14-1.6-.8-1.85-.9-.25-.08-.43-.13-.6.14-.18.27-.7.9-.85 1.08-.16.18-.32.2-.6.07-.27-.14-1.14-.42-2.17-1.34-.8-.72-1.34-1.6-1.5-1.87-.15-.27-.02-.42.12-.55.12-.12.27-.32.4-.48.14-.16.18-.27.27-.45.1-.18.05-.34-.02-.48-.07-.14-.6-1.5-.85-2.05-.2-.5-.42-.5-.6-.5z"/></svg> Request an Office Appointment</a>
-      <p class="btn-note">An office visit is for understanding our packages and completed work. It is not a site visit to your property.</p>
-    </div>
-  </div>
-</div></section>
 
 <section class="section section--alt" id="contact"><div class="container">
   <div class="section-head"><h2>Customer enquiry and contact</h2>
