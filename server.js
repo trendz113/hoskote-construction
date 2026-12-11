@@ -75,6 +75,14 @@ function cleanPhone(raw) {
   return String(raw).trim().slice(0, 20);
 }
 
+// Google Search Console HTML-file verification. Set GOOGLE_SITE_VERIFICATION in Railway to the file name Google gives you, for example google1a2b3c4d5e6f.html
+app.get(/^\/(google[a-z0-9]+)\.html$/i, (req, res, next) => {
+  const want = (process.env.GOOGLE_SITE_VERIFICATION || '').trim().replace(/\.html$/i, '').toLowerCase();
+  const got = req.params[0].toLowerCase();
+  if (!want || want !== got) return next();
+  res.type('text/html').send('google-site-verification: ' + got + '.html');
+});
+
 // Optional Google tags. Nothing loads until you set GA_MEASUREMENT_ID and/or GOOGLE_ADS_ID in Railway.
 app.get('/assets/tags.js', (req, res) => {
   const ga = (process.env.GA_MEASUREMENT_ID || '').trim();
