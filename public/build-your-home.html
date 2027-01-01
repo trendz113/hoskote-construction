@@ -726,7 +726,7 @@ h4 { font-size: 1.15rem; font-family: var(--font-body); font-weight: 600; }
             <h3>🔑 Your keys have arrived!</h3>
             <p style="font-size:.92rem;">That was a preview, and nothing was built. Want the real thing? A real house starts with a clear enquiry, a property inspection (adjusted against your package if you build with us) and a written agreement.</p>
             <div class="jr__ctas">
-              <button type="button" class="btn btn--primary btn--lg" id="jr-real">Request my real estimate</button>
+              <button type="button" class="btn btn--primary btn--lg" id="jr-real">Talk to us about building</button>
               <a class="btn btn--whatsapp btn--lg" id="jr-wa" href="https://wa.me/919742801802">WhatsApp us this plan</a>
             </div>
             <p style="margin-top:.8rem;"><button type="button" class="btn btn--ghost btn--sm" id="jr-replay">↻ Watch it again</button> <button type="button" class="btn btn--ghost btn--sm" id="jr-restart">Design another home</button></p>
@@ -1101,7 +1101,7 @@ function phoneLooksValid(raw) {
       $('jr-done').hidden = false; confetti(); track('journey_completed');
       $('jr-done').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'nearest' });
       var t = totals();
-      var msg = 'Hi, I tried the dream home preview: ' + FLOOR_NAME[st.floors] + ', ' + t.area + ' sq ft, ' + PKGS[st.pkg].name + '. Base construction ' + inr(t.base) + '. I would like a real estimate.';
+      var msg = 'Hi, I tried the dream home preview: ' + FLOOR_NAME[st.floors] + ', ' + t.area + ' sq ft, ' + PKGS[st.pkg].name + '. Base construction ' + inr(t.base) + '. I want to build with Hoskote Construction.';
       $('jr-wa').href = 'https://wa.me/919742801802?text=' + encodeURIComponent(msg);
     }
     advance();

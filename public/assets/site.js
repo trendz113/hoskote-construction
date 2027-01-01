@@ -153,7 +153,7 @@ async function submitForm() {
     if (!p || !msg || msg.value) return;
     var ok = { Comfortable: 1, 'Better-Living': 1, 'Dream-Home': 1, 'Dream Home': 1 };
     if (!ok[p]) return;
-    msg.value = 'I would like a detailed estimate for the ' + p.replace('-Home', ' Home') + ' package.';
+    msg.value = 'I want to build with Hoskote Construction under the ' + p.replace('-Home', ' Home') + ' package.';
     var t = document.getElementById('cf-type'); if (t) t.value = 'Cost Estimate';
   } catch (e) { /* ignore */ }
 })();
