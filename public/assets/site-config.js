@@ -22,8 +22,8 @@ window.HC_CONFIG = {
   email: 'hello@hoskoteconstruction.in',
 
   inspection: {
-    fee: 1000,
-    adjustment: 'full'
+    fee: null,
+    adjustment: null
   },
 
   serviceArea: 'Hoskote and mutually agreed nearby locations',

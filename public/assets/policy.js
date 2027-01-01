@@ -46,7 +46,7 @@
         'Approximate size:',
         'Preferred visit dates:',
         '',
-        'I understand that the visit is scheduled only after the inspection terms are agreed with me, and that a physical inspection is not legal title verification, auction valuation, soil testing or a structural safety certificate. Please review my details and explain the inspection terms.'
+        'I understand that there are no free quotes, that the visit is by appointment, and that a physical inspection is not legal title verification, auction valuation, soil testing or a structural safety certificate. Please review my details and explain the inspection terms.'
       ].join('\n');
     },
     contractor: function () {
